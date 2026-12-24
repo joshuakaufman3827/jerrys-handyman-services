@@ -1,260 +1,198 @@
-/* GLOBAL */
-body {
+/* RESET */
+* {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
   font-family: Arial, sans-serif;
+  background: #f5f5f5;
   color: #333;
-  background: #f7f7f7;
+  line-height: 1.6;
 }
 
-h1, h2, h3 {
-  margin-bottom: 1rem;
-}
-
-/* FULL-WIDTH SECTION SYSTEM */
-.section {
-  width: 100%;
-  padding: 4rem 0;
-}
-
-.container {
-  width: min(1200px, 90%);
-  margin: 0 auto;
-}
-
-/* BRAND COLORS */
-:root {
-  --primary: #d62828; /* Mr. Handyman red */
-  --accent: #fbbf24;
-  --dark: #1e1e1e;
-  --light: #ffffff;
-  --gray: #f2f2f2;
-}
-
-/* HEADER */
-.header {
-  background: white;
+/* NAVIGATION */
+.navbar {
+  background: #222;
   padding: 1rem 0;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+  color: #fff;
 }
 
-.header-inner {
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0 1.5rem;
 }
 
 .logo {
-  font-weight: bold;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 }
 
-.nav a {
-  margin-left: 1.25rem;
-  text-decoration: none;
-  color: #333;
-  font-weight: 600;
-}
-
-.nav-btn {
-  background: var(--primary);
-  color: white;
-  padding: 0.5rem 1rem;
-  border-radius: 6px;
-}
-
-/* MOBILE MENU */
-.mobile-menu-icon {
-  display: none;
-  font-size: 1.8rem;
-  cursor: pointer;
-}
-
-.mobile-nav {
-  display: none;
-  flex-direction: column;
-  background: white;
-  padding: 1rem;
-}
-
-.mobile-nav.open {
+.nav-links {
+  list-style: none;
   display: flex;
+  gap: 1.5rem;
 }
 
-.mobile-nav a {
-  padding: 0.75rem 0;
-  border-bottom: 1px solid #eee;
-}
-
-/* BUTTONS */
-.btn {
-  display: inline-block;
-  padding: 0.75rem 1.75rem;
-  border-radius: 6px;
-  font-weight: bold;
+.nav-links a {
+  color: #fff;
   text-decoration: none;
-  transition: 0.2s ease;
+  font-size: 0.95rem;
 }
 
 /* HERO */
 .hero {
-  background: var(--primary);
-  color: white;
+  background: url('https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 6rem 0;
+  color: #fff;
+  padding: 2rem;
 }
 
-.hero-btn {
-  background: var(--accent);
-  color: var(--primary);
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
 }
 
-/* ABOUT */
-.about {
-  background: white;
-  text-align: center;
-}
-
-/* SERVICES */
-.services {
-  background: var(--gray);
-}
-
-.service-category {
-  margin-top: 2rem;
-  font-size: 1.4rem;
-}
-
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
+.btn {
+  display: inline-block;
+  background: #ff9800;
+  padding: 0.75rem 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
   margin-top: 1rem;
 }
 
-.service-card {
-  background: white;
-  padding: 2rem;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  text-align: center;
-  font-size: 1rem;
+/* SECTIONS */
+section {
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: auto;
 }
 
-.icon {
-  display: block;
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* WHY CHOOSE ME */
+.why ul {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.why li {
+  margin: 0.5rem 0;
+}
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.service-card {
+  background: #fff;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
 }
 
 /* PRICING */
-.pricing {
-  background: white;
-  text-align: center;
-}
-
 .pricing-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
-  margin-top: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
 }
 
 .price-card {
-  background: white;
+  background: #fff;
   padding: 2rem;
+  text-align: center;
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
 }
 
 .price {
   font-size: 2rem;
-  font-weight: bold;
-  color: var(--primary);
+  margin-top: 0.5rem;
 }
 
 /* TESTIMONIALS */
-.testimonials {
-  background: white;
-  text-align: center;
-}
-
 .testimonial-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
-  margin-top: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
 }
 
-.testimonial-card {
-  background: var(--gray);
-  padding: 2rem;
+.testimonial {
+  background: #fff;
+  padding: 1.5rem;
   border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
   font-style: italic;
 }
 
 /* GALLERY */
-.gallery {
-  background: #e5e5e5;
-}
-
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1rem;
-  margin-top: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
 }
 
-.gallery-item {
-  background: #cbd5e1;
+.gallery-item img {
+  width: 100%;
   height: 220px;
+  object-fit: cover;
   border-radius: 8px;
 }
 
-/* CONTACT */
-.contact {
-  background: var(--primary);
-  color: white;
+.gallery-item p {
   text-align: center;
+  margin-top: 0.5rem;
 }
 
+/* CONTACT */
 .contact-form {
-  display: grid;
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
   gap: 1rem;
-  max-width: 500px;
-  margin: 2rem auto 0;
 }
 
 .contact-form input,
 .contact-form textarea {
   padding: 0.75rem;
-  border-radius: 6px;
-  border: none;
+  border-radius: 5px;
+  border: 1px solid #ccc;
 }
 
-.form-btn {
-  background: var(--accent);
-  color: var(--primary);
+.contact-form button {
+  background: #ff9800;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 5px;
 }
 
 /* FOOTER */
-.footer {
-  background: var(--dark);
-  color: white;
+.site-footer {
   text-align: center;
-  padding: 2rem 0;
+  padding: 2rem 1rem;
+  background: #222;
+  color: #fff;
+  margin-top: 2rem;
 }
-
-/* RESPONSIVE */
-@media (max-width: 768px) {
-  .nav {
-    display: none;
-  }
-  .mobile-menu-icon {
-    display: block;
-  }
-}
-
-
