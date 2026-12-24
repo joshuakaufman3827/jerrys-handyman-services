@@ -188,6 +188,11 @@ h2 {
   border-radius: 5px;
 }
 
+.form-status {
+  text-align: center;
+  font-weight: bold;
+}
+
 /* FOOTER */
 .site-footer {
   text-align: center;

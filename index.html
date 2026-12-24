@@ -154,12 +154,14 @@
   <section id="contact" class="contact">
     <h2>Contact Me</h2>
 
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required />
-      <input type="text" placeholder="Your Phone Number" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" required></textarea>
+    <form class="contact-form" name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="tel" name="phone" placeholder="Your Phone Number" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
       <button type="submit" class="btn">Send Message</button>
+      <p class="form-status" role="status"></p>
     </form>
   </section>
 
@@ -169,5 +171,6 @@
     <p><strong>Phone:</strong> (530) 852-2838</p>
   </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
